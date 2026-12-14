@@ -428,28 +428,41 @@ function App() {
   }, [accessToken]);
 
   // LOAD CART
-  const loadCart = async () => {
-    const response = await authorizedRequest("/api/cart/", {
-      method: "GET",
-    });
+  // LOAD CART
+const loadCart = async () => {
+  const response = await authorizedRequest("/api/cart/", {
+    method: "GET",
+  });
 
-    if (!response.ok) {
-      throw new Error("Could not load your saved cart.");
-    }
+  if (!response.ok) {
+    throw new Error("Could not load your saved cart.");
+  }
 
-    const cartData = await response.json();
-    const items = cartData.items || [];
+  const cartData = await response.json();
+  const items = cartData.items || [];
 
-    setCartItems(items);
+  const updatedItems = items.map((item) => {
+    const productName = (
+      item.product_name ||
+      item.product_title ||
+      ""
+    ).toLowerCase().trim();
 
-    setCartCount(
-      items.reduce(
-        (total, item) => total + Number(item.quantity || 0),
-        0
-      )
-    );
-  };
+    return {
+      ...item,
+      product_image: productImages[productName] || fallbackImage,
+    };
+  });
 
+  setCartItems(updatedItems);
+
+  setCartCount(
+    updatedItems.reduce(
+      (total, item) => total + Number(item.quantity || 0),
+      0
+    )
+  );
+};
   // LOAD CART WHEN USER LOGS IN
   useEffect(() => {
     if (!accessToken) {
