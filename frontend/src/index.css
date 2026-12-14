@@ -1,0 +1,29 @@
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #193b2d;
+  background: #fffdf8;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+.register-page{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;background:#f4f8f1;color:#193b2d}.register-card{width:100%;max-width:440px;padding:36px;background:#fff;border-radius:18px;box-shadow:0 10px 35px rgba(0,0,0,.08)}.register-logo{display:flex;align-items:center;justify-content:center;gap:10px;color:#247447;font-size:25px;font-weight:800;margin-bottom:22px}.register-card h1{text-align:center;margin:0 0 8px}.register-card>p{text-align:center;color:#758078}.register-card label{display:block;margin:17px 0 0;font-weight:600}.register-card input{display:block;width:100%;box-sizing:border-box;margin-top:7px;padding:13px;border:1px solid #d8e2d9;border-radius:8px;font:inherit}.register-card>button{width:100%;padding:14px;margin-top:22px;border:0;border-radius:8px;background:#247447;color:white;font-weight:700;cursor:pointer}.register-footer button{border:0;background:transparent;color:#247447;font-weight:700;cursor:pointer}.register-error{color:#b42318}.register-success{color:#247447}

@@ -1,0 +1,394 @@
+
+/* =====================================
+   REGISTER PAGE
+===================================== */
+
+.register-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 35px 18px;
+  background: linear-gradient(135deg, #f0f8f1, #fffdf7);
+  font-family: "DM Sans", sans-serif;
+}
+
+/* =====================================
+   REGISTER CARD
+===================================== */
+
+.register-card {
+  width: 100%;
+  max-width: 460px;
+  padding: 36px;
+  box-sizing: border-box;
+  background: #ffffff;
+  border: 1px solid #e8eee8;
+  border-radius: 22px;
+  box-shadow: 0 15px 45px rgba(25, 59, 45, 0.10);
+}
+
+.register-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  color: #23834d;
+  font-size: 25px;
+  font-weight: 800;
+  margin-bottom: 24px;
+}
+
+.register-card h1 {
+  margin: 0;
+  color: #193b2d;
+  font-size: 29px;
+  font-weight: 800;
+  text-align: center;
+}
+
+.register-description {
+  color: #78877e;
+  font-size: 14px;
+  line-height: 1.6;
+  text-align: center;
+  margin: 9px 0 25px;
+}
+
+/* =====================================
+   INPUT FIELDS
+===================================== */
+
+.register-card label {
+  display: block;
+  margin-bottom: 17px;
+  color: #294b39;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.register-card input,
+.register-card textarea {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  margin-top: 8px;
+  padding: 13px 14px;
+  border: 1px solid #dce6dd;
+  border-radius: 11px;
+  outline: none;
+  background: #fbfdfb;
+  color: #193b2d;
+  font-family: inherit;
+  font-size: 14px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.register-card input::placeholder,
+.register-card textarea::placeholder {
+  color: #a1ada4;
+}
+
+.register-card input:focus,
+.register-card textarea:focus {
+  border-color: #269653;
+  box-shadow: 0 0 0 3px rgba(38, 150, 83, 0.12);
+  background: #ffffff;
+}
+
+.register-card textarea {
+  min-height: 85px;
+  resize: vertical;
+}
+
+/* =====================================
+   ACCOUNT TYPE SECTION
+===================================== */
+
+.register-role-section {
+  margin-top: 23px;
+  margin-bottom: 23px;
+}
+
+.register-role-heading {
+  display: block;
+  margin-bottom: 12px;
+  color: #294b39;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+/* Customer and Vendor layout */
+
+.register-role-options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+/* Individual account cards */
+
+.register-card .register-role-card {
+  width: 100%;
+  min-height: 125px;
+  padding: 17px 10px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  background: #ffffff;
+  color: #294b39;
+
+  border: 1.5px solid #dce8de;
+  border-radius: 15px;
+
+  font-family: inherit;
+  text-align: center;
+  cursor: pointer;
+
+  box-shadow: 0 3px 10px rgba(25, 59, 45, 0.04);
+  transition: all 0.25s ease;
+}
+
+/* Icon */
+
+.register-card .register-role-card svg {
+  color: #23834d;
+  transition: transform 0.25s ease;
+}
+
+/* Customer / Vendor text */
+
+.register-card .register-role-card span {
+  color: #193b2d;
+  font-size: 15px;
+  font-weight: 800;
+}
+
+/* Description */
+
+.register-card .register-role-card small {
+  color: #78877e;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+/* Hover effect */
+
+.register-card .register-role-card:hover {
+  background: #f4faf5;
+  border-color: #23834d;
+  transform: translateY(-3px);
+  box-shadow: 0 7px 16px rgba(35, 131, 77, 0.09);
+}
+
+.register-card .register-role-card:hover svg {
+  transform: scale(1.1);
+}
+
+/* Selected account card */
+
+.register-card .register-role-card.selected {
+  background: #eaf6ed;
+  border: 2px solid #23834d;
+  box-shadow: 0 5px 15px rgba(35, 131, 77, 0.13);
+}
+
+.register-card .register-role-card.selected svg {
+  color: #17683b;
+}
+
+.register-card .register-role-card.selected span {
+  color: #17683b;
+}
+
+.register-card .register-role-card.selected small {
+  color: #477557;
+}
+
+/* Keyboard focus */
+
+.register-card .register-role-card:focus-visible {
+  outline: 3px solid rgba(35, 131, 77, 0.2);
+  outline-offset: 3px;
+}
+
+/* =====================================
+   VENDOR STORE INFORMATION
+===================================== */
+
+.vendor-registration-fields {
+  margin: 22px 0;
+  padding: 20px;
+  background: #f5faf5;
+  border: 1px solid #dcecdf;
+  border-radius: 15px;
+  animation: registerSlideIn 0.25s ease;
+}
+
+.vendor-registration-fields h3 {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 0 0 18px;
+  color: #193b2d;
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.vendor-registration-fields h3 svg {
+  color: #23834d;
+}
+
+.vendor-registration-fields label:last-child {
+  margin-bottom: 0;
+}
+
+@keyframes registerSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =====================================
+   REGISTER BUTTON
+===================================== */
+
+.register-card .register-submit-button {
+  display: block;
+  width: 100%;
+  padding: 14px;
+  margin-top: 20px;
+
+  border: none;
+  border-radius: 11px;
+
+  background: #23834d;
+  color: #ffffff;
+
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 800;
+
+  cursor: pointer;
+  box-shadow: 0 5px 13px rgba(35, 131, 77, 0.16);
+  transition: background 0.2s, transform 0.2s, box-shadow 0.2s;
+}
+
+.register-card .register-submit-button:hover {
+  background: #17683b;
+  transform: translateY(-2px);
+  box-shadow: 0 7px 17px rgba(35, 131, 77, 0.22);
+}
+
+.register-card .register-submit-button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+/* =====================================
+   ERROR AND SUCCESS MESSAGES
+===================================== */
+
+.register-card .register-error {
+  color: #c0392b;
+  background: #fff2f0;
+  border: 1px solid #f3d0cb;
+  border-radius: 9px;
+  padding: 10px 12px;
+  font-size: 13px;
+  text-align: left;
+  margin: 12px 0;
+}
+
+.register-card .register-success {
+  color: #23834d;
+  background: #eff9f1;
+  border: 1px solid #d2ead7;
+  border-radius: 9px;
+  padding: 10px 12px;
+  font-size: 13px;
+  text-align: left;
+  margin: 12px 0;
+}
+
+/* =====================================
+   LOGIN FOOTER
+===================================== */
+
+.register-card .register-footer {
+  margin-top: 23px;
+  margin-bottom: 0;
+  color: #78877e;
+  font-size: 14px;
+  text-align: center;
+}
+
+.register-card .register-footer button {
+  display: inline;
+  width: auto;
+  padding: 0;
+  margin: 0;
+
+  border: none;
+  background: transparent;
+  color: #23834d;
+
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 800;
+
+  cursor: pointer;
+}
+
+.register-card .register-footer button:hover {
+  color: #17683b;
+  text-decoration: underline;
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 480px) {
+  .register-page {
+    padding: 20px 12px;
+  }
+
+  .register-card {
+    padding: 26px 20px;
+    border-radius: 18px;
+  }
+
+  .register-card h1 {
+    font-size: 25px;
+  }
+
+  .register-role-options {
+    gap: 10px;
+  }
+
+  .register-card .register-role-card {
+    min-height: 115px;
+    padding: 14px 7px;
+  }
+
+  .register-card .register-role-card span {
+    font-size: 14px;
+  }
+
+  .register-card .register-role-card small {
+    font-size: 11px;
+  }
+}
